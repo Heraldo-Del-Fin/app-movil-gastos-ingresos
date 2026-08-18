@@ -28,7 +28,7 @@
       [
         "expo-router",
         {
-          "root": "src"
+          "root": "./src/app"
         }
       ],
       "expo-sqlite",
