@@ -43,17 +43,19 @@
             "backgroundColor": "#0D0D1A"
           }
         }
-      ],
-      "expo-asset",
-      "expo-web-browser",
-      "expo-head",
-      "expo-status-bar"
+      ]
     ],
     "experiments": {
       "typedRoutes": true
     },
     "router": {
       "root": "src"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "7418ecd5-d999-4e76-9aba-65ae93271697"
+      }
     }
   }
 }
